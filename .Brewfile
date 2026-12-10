@@ -143,8 +143,6 @@ brew "peco"
 brew "perl"
 # Draw UML diagrams
 brew "plantuml"
-# Object-relational database system
-brew "postgresql@14"
 # Persistent key-value database, with built-in net interface
 brew "redis", restart_service: :changed, link: false
 # Search tool like grep and The Silver Searcher
