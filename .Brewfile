@@ -1,4 +1,3 @@
-tap "hashicorp/tap"
 tap "macvim-dev/macvim"
 tap "osx-cross/avr"
 tap "wpscanteam/tap"

@@ -4,7 +4,9 @@
 ruby = "4.0"
 node = "24"
 python = "3.13"
-terraform = "1.15"
+# HashiCorp のリリース署名鍵が流出した件（HCSEC-2026-64、2026-12-05）への対応で、
+# 12/5 より前に公開されたバージョンに完全一致で固定する。鍵のローテーション完了が発表されるまで上げない
+terraform = "1.15.9"
 # onelogin-aws-cli 0.1.19 は pkg_resources を使うため、pkg_resources が残っている setuptools を一緒に入れる
 "pipx:onelogin-aws-cli" = { version = "0.1.19", uvx_args = "--python 3.13 --with setuptools<81" }
 "pipx:cfn-lint" = "latest"
