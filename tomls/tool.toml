@@ -77,7 +77,7 @@ rev = '725c989'
 
 [[plugins]]
 repo = 'Shougo/vimproc'
-rev = '480e04a'
+rev = '945ec5d'
 build = 'make'
 
 [[plugins]]
@@ -110,7 +110,7 @@ let g:plantuml_executable_script = "~/dotfiles/plantuml"
 
 [[plugins]]
 repo = 'w0rp/ale'
-rev = '422c0e8'
+rev = 'd3ad3de'
 hook_add = '''
 let g:ale_sign_column_always = 1
 let g:ale_sign_error = '-E'

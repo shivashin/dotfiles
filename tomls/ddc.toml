@@ -12,11 +12,11 @@ rev = '0d58fe6'
 
 [[plugins]]
 repo = 'Shougo/ddc-ui-pum'
-rev = 'f7f3343'
+rev = '1f9f10c'
 
 [[plugins]]
 repo = 'Shougo/pum.vim'
-rev = '16a70a7'
+rev = '2.1'
 
 [[plugins]]
 repo = 'LumaKernel/ddc-source-file'
@@ -40,7 +40,7 @@ rev = 'bc2416d'
 
 [[plugins]]
 repo = 'Shougo/ddc.vim'
-rev = '5e00c10'
+rev = '6b48eb9'
 depends = ['denops.vim']
 hook_source = '''
 call ddc#custom#patch_global('ui', 'pum.vim')

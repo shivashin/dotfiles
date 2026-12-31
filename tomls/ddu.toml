@@ -40,7 +40,7 @@ rev = 'e4cd38a'
 
 [[plugins]]
 repo = 'Shougo/ddu-source-register'
-rev = 'cb98be5'
+rev = 'd700be8'
 
 [[plugins]]
 repo = 'shun/ddu-source-rg'
